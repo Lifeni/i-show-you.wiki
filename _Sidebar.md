@@ -1,0 +1,3 @@
+For frequently asked questions, please see the FAQ page. If you have any other questions, please feel free to create a new Issue and let me know.
+
+对于常见的问题，请查看 常见问题 页面。 如果你有疑问，欢迎通过 Issue 告诉我。
